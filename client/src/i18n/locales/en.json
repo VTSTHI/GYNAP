@@ -1,0 +1,199 @@
+{
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "next": "Next",
+    "previous": "Previous",
+    "submit": "Submit",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "required": "Required",
+    "optional": "Optional",
+    "yes": "Yes",
+    "no": "No",
+    "select": "Select...",
+    "selectOption": "Please select...",
+    "complete": "Complete",
+    "search": "Search",
+    "filter": "Filter",
+    "clear": "Clear",
+    "edit": "Edit",
+    "delete": "Delete",
+    "view": "View",
+    "close": "Close",
+    "confirm": "Confirm",
+    "back": "Back",
+    "home": "Home",
+    "login": "Login",
+    "logout": "Logout",
+    "admin": "Administrator",
+    "language": "Language"
+  },
+  "navigation": {
+    "questionnaire": "Questionnaire",
+    "admin": "Administration",
+    "overview": "Overview",
+    "statistics": "Statistics",
+    "changeLog": "Change Log"
+  },
+  "auth": {
+    "adminLogin": "Admin Login",
+    "email": "Email",
+    "password": "Password",
+    "loginButton": "Login",
+    "invalidCredentials": "Invalid credentials",
+    "loginSuccess": "Successfully logged in",
+    "logoutSuccess": "Successfully logged out"
+  },
+  "questionnaire": {
+    "title": "Au Pair Questionnaire",
+    "subtitle": "Please fill out all required fields",
+    "sections": {
+      "personalInfo": "Personal Information",
+      "languages": "Language Skills",
+      "experience": "Experience with Children",
+      "preferences": "Preferences and Availability",
+      "additional": "Additional Information"
+    },
+    "fields": {
+      "firstName": "First Name",
+      "lastName": "Last Name",
+      "dateOfBirth": "Date of Birth",
+      "gender": "Gender",
+      "nationality": "Nationality",
+      "countryOfResidence": "Country of Residence",
+      "email": "Email Address",
+      "phone": "Phone Number",
+      "nativeLanguage": "Native Language",
+      "germanLevel": "German Language Level",
+      "englishLevel": "English Language Level",
+      "otherLanguages": "Other Languages",
+      "childcareExperience": "Childcare Experience",
+      "ageGroups": "Preferred Age Groups",
+      "experienceDescription": "Experience Description",
+      "startDate": "Preferred Start Date",
+      "duration": "Preferred Duration",
+      "workingHours": "Preferred Working Hours",
+      "specialNeeds": "Willingness for Special Needs",
+      "drivingLicense": "Driving License Available",
+      "swimming": "Swimming Skills",
+      "hobbies": "Hobbies and Interests",
+      "motivation": "Why do you want to become an Au Pair?",
+      "additionalInfo": "Additional Information"
+    },
+    "options": {
+      "gender": {
+        "female": "Female",
+        "male": "Male",
+        "other": "Other"
+      },
+      "languageLevel": {
+        "beginner": "Beginner",
+        "intermediate": "Intermediate",
+        "advanced": "Advanced",
+        "fluent": "Fluent"
+      },
+      "experience": {
+        "none": "No Experience",
+        "little": "Little Experience",
+        "moderate": "Moderate Experience",
+        "extensive": "Extensive Experience"
+      },
+      "ageGroups": {
+        "0-2": "0-2 years",
+        "3-5": "3-5 years",
+        "6-10": "6-10 years",
+        "11-15": "11-15 years",
+        "16+": "16+ years"
+      },
+      "duration": {
+        "6": "6 months",
+        "12": "12 months",
+        "18": "18 months",
+        "24": "24 months"
+      },
+      "workingHours": {
+        "25": "25 hours/week",
+        "30": "30 hours/week",
+        "35": "35 hours/week",
+        "40": "40 hours/week"
+      },
+      "specialNeeds": {
+        "disabilities": "Children with disabilities",
+        "allergies": "Children with allergies",
+        "medical": "Medical care",
+        "none": "No special needs"
+      }
+    },
+    "messages": {
+      "saveSuccess": "Responses saved successfully",
+      "saveError": "Error saving responses",
+      "loadError": "Error loading responses",
+      "completeSuccess": "Questionnaire completed successfully",
+      "invalidToken": "Invalid or expired invitation link",
+      "tokenExpired": "The invitation link has expired"
+    }
+  },
+  "admin": {
+    "title": "Administration",
+    "overview": {
+      "title": "Au Pair Overview",
+      "totalAuPairs": "Total Au Pairs",
+      "completedQuestionnaires": "Completed Questionnaires",
+      "recentRegistrations": "Recent Registrations (30 days)",
+      "generateInvitation": "Generate Invitation Link",
+      "invitationGenerated": "Invitation link generated",
+      "copyLink": "Copy Link",
+      "linkCopied": "Link copied to clipboard"
+    },
+    "table": {
+      "name": "Name",
+      "age": "Age",
+      "nationality": "Nationality",
+      "country": "Country",
+      "createdAt": "Created At",
+      "updatedAt": "Updated At",
+      "status": "Status",
+      "actions": "Actions",
+      "completed": "Completed",
+      "incomplete": "Incomplete"
+    },
+    "details": {
+      "title": "Au Pair Details",
+      "personalInfo": "Personal Information",
+      "questionnaireResponses": "Questionnaire Responses",
+      "changeLog": "Change Log",
+      "noChanges": "No changes available"
+    },
+    "statistics": {
+      "title": "Statistics",
+      "byNationality": "By Nationality",
+      "byCountry": "By Country of Residence",
+      "completionRate": "Completion Rate"
+    },
+    "invitations": {
+      "title": "Invitation Links",
+      "generateNew": "Generate New Link",
+      "expiresIn": "Expires in",
+      "days": "days",
+      "never": "Never",
+      "used": "Used",
+      "unused": "Unused",
+      "expired": "Expired"
+    }
+  },
+  "errors": {
+    "networkError": "Network error. Please try again.",
+    "serverError": "Server error. Please try again later.",
+    "unauthorized": "Unauthorized. Please log in.",
+    "forbidden": "Access denied.",
+    "notFound": "Not found.",
+    "validationError": "Validation error. Please check your inputs.",
+    "requiredField": "This field is required.",
+    "invalidEmail": "Invalid email address.",
+    "invalidDate": "Invalid date.",
+    "invalidPhone": "Invalid phone number."
+  }
+}
+

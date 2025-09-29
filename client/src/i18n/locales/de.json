@@ -1,0 +1,199 @@
+{
+  "common": {
+    "save": "Speichern",
+    "cancel": "Abbrechen",
+    "next": "Weiter",
+    "previous": "Zurück",
+    "submit": "Absenden",
+    "loading": "Lädt...",
+    "error": "Fehler",
+    "success": "Erfolgreich",
+    "required": "Erforderlich",
+    "optional": "Optional",
+    "yes": "Ja",
+    "no": "Nein",
+    "select": "Auswählen...",
+    "selectOption": "Bitte auswählen...",
+    "complete": "Abschließen",
+    "search": "Suchen",
+    "filter": "Filtern",
+    "clear": "Löschen",
+    "edit": "Bearbeiten",
+    "delete": "Löschen",
+    "view": "Anzeigen",
+    "close": "Schließen",
+    "confirm": "Bestätigen",
+    "back": "Zurück",
+    "home": "Startseite",
+    "login": "Anmelden",
+    "logout": "Abmelden",
+    "admin": "Administrator",
+    "language": "Sprache"
+  },
+  "navigation": {
+    "questionnaire": "Fragebogen",
+    "admin": "Administration",
+    "overview": "Übersicht",
+    "statistics": "Statistiken",
+    "changeLog": "Änderungsprotokoll"
+  },
+  "auth": {
+    "adminLogin": "Admin-Anmeldung",
+    "email": "E-Mail",
+    "password": "Passwort",
+    "loginButton": "Anmelden",
+    "invalidCredentials": "Ungültige Anmeldedaten",
+    "loginSuccess": "Erfolgreich angemeldet",
+    "logoutSuccess": "Erfolgreich abgemeldet"
+  },
+  "questionnaire": {
+    "title": "Au Pair Fragebogen",
+    "subtitle": "Bitte füllen Sie alle erforderlichen Felder aus",
+    "sections": {
+      "personalInfo": "Persönliche Informationen",
+      "languages": "Sprachkenntnisse",
+      "experience": "Erfahrung mit Kindern",
+      "preferences": "Präferenzen und Verfügbarkeit",
+      "additional": "Zusätzliche Informationen"
+    },
+    "fields": {
+      "firstName": "Vorname",
+      "lastName": "Nachname",
+      "dateOfBirth": "Geburtsdatum",
+      "gender": "Geschlecht",
+      "nationality": "Nationalität",
+      "countryOfResidence": "Land des Wohnsitzes",
+      "email": "E-Mail-Adresse",
+      "phone": "Telefonnummer",
+      "nativeLanguage": "Muttersprache",
+      "germanLevel": "Deutschkenntnisse",
+      "englishLevel": "Englischkenntnisse",
+      "otherLanguages": "Weitere Sprachen",
+      "childcareExperience": "Betreuungserfahrung",
+      "ageGroups": "Bevorzugte Altersgruppen",
+      "experienceDescription": "Beschreibung der Erfahrung",
+      "startDate": "Gewünschter Starttermin",
+      "duration": "Gewünschte Dauer",
+      "workingHours": "Gewünschte Arbeitsstunden",
+      "specialNeeds": "Bereitschaft für besondere Bedürfnisse",
+      "drivingLicense": "Führerschein vorhanden",
+      "swimming": "Schwimmfähigkeiten",
+      "hobbies": "Hobbys und Interessen",
+      "motivation": "Warum möchten Sie Au Pair werden?",
+      "additionalInfo": "Weitere Informationen"
+    },
+    "options": {
+      "gender": {
+        "female": "Weiblich",
+        "male": "Männlich",
+        "other": "Andere"
+      },
+      "languageLevel": {
+        "beginner": "Anfänger",
+        "intermediate": "Mittelstufe",
+        "advanced": "Fortgeschritten",
+        "fluent": "Fließend"
+      },
+      "experience": {
+        "none": "Keine Erfahrung",
+        "little": "Wenig Erfahrung",
+        "moderate": "Mittlere Erfahrung",
+        "extensive": "Umfangreiche Erfahrung"
+      },
+      "ageGroups": {
+        "0-2": "0-2 Jahre",
+        "3-5": "3-5 Jahre",
+        "6-10": "6-10 Jahre",
+        "11-15": "11-15 Jahre",
+        "16+": "16+ Jahre"
+      },
+      "duration": {
+        "6": "6 Monate",
+        "12": "12 Monate",
+        "18": "18 Monate",
+        "24": "24 Monate"
+      },
+      "workingHours": {
+        "25": "25 Stunden/Woche",
+        "30": "30 Stunden/Woche",
+        "35": "35 Stunden/Woche",
+        "40": "40 Stunden/Woche"
+      },
+      "specialNeeds": {
+        "disabilities": "Kinder mit Behinderungen",
+        "allergies": "Kinder mit Allergien",
+        "medical": "Medizinische Betreuung",
+        "none": "Keine besonderen Bedürfnisse"
+      }
+    },
+    "messages": {
+      "saveSuccess": "Antworten erfolgreich gespeichert",
+      "saveError": "Fehler beim Speichern der Antworten",
+      "loadError": "Fehler beim Laden der Antworten",
+      "completeSuccess": "Fragebogen erfolgreich abgeschlossen",
+      "invalidToken": "Ungültiger oder abgelaufener Einladungslink",
+      "tokenExpired": "Der Einladungslink ist abgelaufen"
+    }
+  },
+  "admin": {
+    "title": "Administration",
+    "overview": {
+      "title": "Au Pair Übersicht",
+      "totalAuPairs": "Gesamt Au Pairs",
+      "completedQuestionnaires": "Abgeschlossene Fragebögen",
+      "recentRegistrations": "Neue Registrierungen (30 Tage)",
+      "generateInvitation": "Einladungslink generieren",
+      "invitationGenerated": "Einladungslink generiert",
+      "copyLink": "Link kopieren",
+      "linkCopied": "Link in Zwischenablage kopiert"
+    },
+    "table": {
+      "name": "Name",
+      "age": "Alter",
+      "nationality": "Nationalität",
+      "country": "Land",
+      "createdAt": "Erstellt am",
+      "updatedAt": "Aktualisiert am",
+      "status": "Status",
+      "actions": "Aktionen",
+      "completed": "Abgeschlossen",
+      "incomplete": "Unvollständig"
+    },
+    "details": {
+      "title": "Au Pair Details",
+      "personalInfo": "Persönliche Informationen",
+      "questionnaireResponses": "Fragebogen-Antworten",
+      "changeLog": "Änderungsprotokoll",
+      "noChanges": "Keine Änderungen vorhanden"
+    },
+    "statistics": {
+      "title": "Statistiken",
+      "byNationality": "Nach Nationalität",
+      "byCountry": "Nach Wohnsitzland",
+      "completionRate": "Abschlussrate"
+    },
+    "invitations": {
+      "title": "Einladungslinks",
+      "generateNew": "Neuen Link generieren",
+      "expiresIn": "Läuft ab in",
+      "days": "Tagen",
+      "never": "Nie",
+      "used": "Verwendet",
+      "unused": "Nicht verwendet",
+      "expired": "Abgelaufen"
+    }
+  },
+  "errors": {
+    "networkError": "Netzwerkfehler. Bitte versuchen Sie es erneut.",
+    "serverError": "Serverfehler. Bitte versuchen Sie es später erneut.",
+    "unauthorized": "Nicht autorisiert. Bitte melden Sie sich an.",
+    "forbidden": "Zugriff verweigert.",
+    "notFound": "Nicht gefunden.",
+    "validationError": "Validierungsfehler. Bitte überprüfen Sie Ihre Eingaben.",
+    "requiredField": "Dieses Feld ist erforderlich.",
+    "invalidEmail": "Ungültige E-Mail-Adresse.",
+    "invalidDate": "Ungültiges Datum.",
+    "invalidPhone": "Ungültige Telefonnummer."
+  }
+}
+

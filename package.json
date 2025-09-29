@@ -1,0 +1,25 @@
+{
+  "name": "aupair-questionnaire",
+  "version": "1.0.0",
+  "description": "Au Pair Questionnaire System",
+  "main": "server/index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm start",
+    "build": "cd client && npm run build",
+    "install-all": "npm install && cd server && npm install && cd ../client && npm install",
+    "deploy-railway": "echo 'Deploy server to Railway: https://railway.app'",
+    "deploy-vercel": "echo 'Deploy client to Vercel: https://vercel.com'"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": ["aupair", "questionnaire", "react", "nodejs"],
+  "author": "VTS",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
+
