@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { questionnaireAPI, invitationAPI } from '../services/api';
+import { invitationAPI } from '../services/api';
 
 // Working Questionnaire Component
 const WorkingQuestionnaire = () => {
@@ -77,6 +77,8 @@ const WorkingQuestionnaire = () => {
 
   const handleSave = async () => {
     try {
+      // Import questionnaireAPI dynamically to avoid circular dependency
+      const { questionnaireAPI } = await import('../services/api');
       await questionnaireAPI.saveResponses(responses);
       setSaved(true);
       setTimeout(() => setSaved(false), 3000);
